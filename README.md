@@ -2,6 +2,6 @@
 A fast dbt linter, written in rust
 
 
-## Purpose 
+## Purpose
 
 Enforce rules against the DBT manifest.

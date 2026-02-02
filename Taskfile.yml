@@ -1,0 +1,8 @@
+version: '3'
+
+tasks:
+  setup:
+    desc: Install dependencies and setup pre-commit hooks (run 'brew bundle' first)
+    cmds:
+      - pnpm install
+      - pre-commit install -t pre-commit -t commit-msg

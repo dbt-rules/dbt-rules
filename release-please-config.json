@@ -1,0 +1,15 @@
+{
+  "packages": {
+    ".": {
+      "release-type": "rust",
+      "package-name": "dbt-rules",
+      "changelog-path": "CHANGELOG.md",
+      "extra-files": [
+        "Cargo.toml",
+        "pyproject.toml",
+        "Cargo.lock"
+      ]
+    }
+  },
+  "bootstrap-sha": "HEAD"
+}
